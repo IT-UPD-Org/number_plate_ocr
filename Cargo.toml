@@ -1,0 +1,13 @@
+[package]
+name = "ocr-nuber-plate"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.8"
+ndarray = "0.16.1"
+ort = "2.0.0-rc.3"
+yolo-rs = "0.2.0"
+rayon = "1.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
