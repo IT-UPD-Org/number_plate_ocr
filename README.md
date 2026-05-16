@@ -75,7 +75,3 @@ Luu y: Cac bien so duoc xu ly tren cac thread rieng biet, thu tu output co the k
 2. Moi vung bien so duoc crop ra va dua vao model OCR de nhan dang tung ky tu.
 3. Ham read_plate sap xep cac ky tu theo vi tri (trai sang phai), tu dong phan biet bien so 1 dong hay 2 dong.
 4. Ket qua tra ve la chuoi bien so hoan chinh (7-10 ky tu).
-
-## Giay phep
-
-Du an noi bo cua CLB IT PDU - Truong Dai hoc Phan Thiet.
