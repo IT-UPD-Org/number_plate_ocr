@@ -12,7 +12,7 @@ Chuong trinh hoat dong nhu mot subprocess nhan anh qua stdin, thuc hien:
 Ho tro ca bien so 1 dong va 2 dong. Cac bien so duoc xu ly song song bang Rayon.
 
 ## Cau truc project
-
+```
 pdu_number_plate_ocr/
 ├── src/
 │   ├── main.rs              # Entry point, vong lap doc stdin
@@ -24,7 +24,7 @@ pdu_number_plate_ocr/
 │       └── ocr.txt          # Danh sach ky tu nhan dang
 ├── Cargo.toml
 └── Cargo.lock
-
+```
 ## Yeu cau he thong
 
 - Rust 1.85+ (edition 2024)
@@ -55,9 +55,9 @@ Binary image bytes voi dung so byte da khai bao trong metadata.
 - Anh co the la JPEG, PNG hoac bat ky dinh dang nao ho tro boi crate image
 
 ### Ket qua stdout (JSON)
-
+```json
 {"plates": [{"x1": 120.5, "y1": 80.3, "x2": 340.1, "y2": 160.7, "label": "51G12345", "confidence": 0.95}], "processing_id": "request-001"}
-
+```
 Luu y: Cac bien so duoc xu ly tren cac thread rieng biet, thu tu output co the khong theo thu tu nhan. Hay dung processing_id de ghep ket qua.
 
 ## Dependencies
